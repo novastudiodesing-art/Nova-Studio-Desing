@@ -110,53 +110,53 @@ const pageData = {
         `
     },
     'quantum': {
-        title: 'Quantum <span class="gradient-text">Dashboard</span>',
+        title: 'Inmobiliaria <span class="gradient-text">Cima</span>',
         body: `
-            <img src="images/quantum.png" alt="Quantum Dashboard Showcase" style="width: 100%; border-radius: 12px; margin-bottom: 2rem; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
-            <p>Desarrollamos una plataforma de analytics financiero de vanguardia que permite a los usuarios visualizar datos del mercado en tiempo real, con una interfaz intuitiva y potentes herramientas de análisis de datos.</p>
+            <img src="images/real_estate.png" alt="Inmobiliaria Cima Showcase" style="width: 100%; border-radius: 12px; margin-bottom: 2rem; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+            <p>Diseñamos un portal web premium para Bienes Raíces que permite a los compradores explorar propiedades de lujo con recorridos virtuales en 3D interactivos, mapas integrados y filtros avanzados.</p>
             <div class="highlight-box">
-                <strong>El Reto:</strong> Procesar millones de puntos de datos por segundo sin comprometer la fluidez de la interfaz de usuario en el navegador.
+                <strong>El Reto:</strong> Cargar imágenes de altísima resolución y modelos 3D sin ralentizar la experiencia en navegadores móviles.
             </div>
             <h2>Solución Técnica</h2>
             <ul>
-                <li>Arquitectura frontend en React con optimización de renderizado masivo.</li>
-                <li>WebSockets para integración de datos en vivo con latencia ultra-baja.</li>
-                <li>Gráficos financieros personalizados utilizando Canvas/WebGL.</li>
-                <li>Diseño de panel oscuro adaptado para largos periodos de uso.</li>
+                <li>Arquitectura frontend ultra-rápida y optimizada para SEO inmobiliario.</li>
+                <li>Integración con API de mapas interactivos para mostrar amenidades cercanas.</li>
+                <li>Visualizador 3D ligero para recorridos virtuales sin necesidad de instalar apps.</li>
+                <li>Panel de administración seguro para los agentes inmobiliarios.</li>
             </ul>
         `
     },
     'vitatrack': {
-        title: 'Vita<span class="gradient-text">Track</span>',
+        title: 'Medi<span class="gradient-text">Net</span>',
         body: `
-            <img src="images/vitatrack.png" alt="VitaTrack App Showcase" style="width: 100%; border-radius: 12px; margin-bottom: 2rem; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
-            <p>Una aplicación móvil revolucionaria centrada en la salud y el bienestar. VitaTrack utiliza IA para proporcionar recomendaciones personalizadas de hábitos, dieta y ejercicio, todo desde el bolsillo del usuario.</p>
+            <img src="images/med_app.png" alt="MediNet Showcase" style="width: 100%; border-radius: 12px; margin-bottom: 2rem; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+            <p>Una aplicación móvil integral para la gestión de clínicas de salud, permitiendo a los pacientes agendar citas fácilmente y a los médicos acceder a expedientes clínicos de forma digital y encriptada.</p>
             <div class="highlight-box">
-                <strong>El Resultado:</strong> Más de 100,000 descargas en los primeros 3 meses y una puntuación promedio de 4.8 estrellas en las tiendas de aplicaciones.
+                <strong>El Resultado:</strong> Reducción del 60% en inasistencias a citas gracias a las notificaciones automatizadas y una mejor experiencia para el paciente.
             </div>
             <h2>Características Principales</h2>
             <ul>
-                <li>Desarrollo multiplataforma nativo utilizando React Native.</li>
-                <li>Integración con Apple Health y Google Fit.</li>
-                <li>Chatbot impulsado por IA para consultas de bienestar.</li>
-                <li>Sistema de notificaciones inteligentes basadas en contexto.</li>
+                <li>Sistema de agenda interactivo con confirmación por SMS y correo.</li>
+                <li>Expedientes médicos digitales encriptados y seguros.</li>
+                <li>Portal de resultados de laboratorio directamente en la aplicación.</li>
+                <li>Módulo de telemedicina integrado para videoconsultas remotas.</li>
             </ul>
         `
     },
     'luxe': {
-        title: 'Luxe <span class="gradient-text">Market</span>',
+        title: 'Café <span class="gradient-text">El Grano</span>',
         body: `
-            <img src="images/luxe.png" alt="Luxe Market Showcase" style="width: 100%; border-radius: 12px; margin-bottom: 2rem; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
-            <p>Luxe Market es una plataforma de comercio electrónico de moda premium que redefine la experiencia de compra en línea mediante personalización algorítmica y un diseño de interfaz impecable.</p>
+            <img src="images/coffee_shop.png" alt="Café El Grano Showcase" style="width: 100%; border-radius: 12px; margin-bottom: 2rem; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+            <p>Desarrollamos una tienda de E-commerce moderna y minimalista para una cafetería de especialidad, incluyendo un sofisticado sistema de suscripción mensual de granos de café.</p>
             <div class="highlight-box">
-                <strong>Impacto:</strong> Aumento del 45% en la tasa de conversión global y un incremento significativo en el valor promedio de los pedidos (AOV).
+                <strong>Impacto:</strong> Las ventas recurrentes aumentaron un 300% gracias a la implementación de un proceso de compra por suscripción sin fricciones.
             </div>
             <h2>Enfoque de Diseño y Desarrollo</h2>
             <ul>
-                <li>Arquitectura Headless E-commerce con Next.js y Shopify Plus.</li>
-                <li>Motor de recomendación de productos avanzado.</li>
-                <li>Flujo de pago (Checkout) ultra-rápido y optimizado.</li>
-                <li>Dirección de arte minimalista y animaciones de transición fluidas.</li>
+                <li>Tienda en línea personalizada con diseño rústico-minimalista.</li>
+                <li>Flujo de pago optimizado para compras recurrentes (suscripciones).</li>
+                <li>Panel de usuario para gestionar entregas, cambiar tipos de tostado y pausar suscripciones.</li>
+                <li>Integración perfecta con sistemas de logística y paquetería local.</li>
             </ul>
         `
     },
