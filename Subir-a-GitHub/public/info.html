@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova Studio — Información</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .info-content h2 { color: var(--text-primary); margin: 2rem 0 1rem; font-size: 1.8rem; font-family: var(--font-display); }
+        .info-content h3 { color: var(--text-primary); margin: 1.5rem 0 0.8rem; font-size: 1.4rem; }
+        .info-content p { margin-bottom: 1.2rem; }
+        .info-content ul { margin-left: 1.5rem; margin-bottom: 1.5rem; }
+        .info-content li { margin-bottom: 0.5rem; }
+        .info-content .highlight-box {
+            background: rgba(99, 102, 241, 0.1);
+            border-left: 4px solid var(--accent-1);
+            padding: 1.5rem;
+            border-radius: 0 8px 8px 0;
+            margin: 2rem 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-nova">
+                    <div class="logo-nova-ring logo-nova-ring-1"></div>
+                    <div class="logo-nova-ring logo-nova-ring-2"></div>
+                    <div class="logo-nova-ring logo-nova-ring-3"></div>
+                    <div class="logo-nova-core"></div>
+                </div>
+                <span class="logo-text">Nova Studio</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <!-- Nav link injected by info.js -->
+            </div>
+            <a href="index.html" class="nav-cta">Volver al Inicio</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Menú">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Content Section -->
+    <main style="min-height: 80vh; padding-top: 150px; padding-bottom: 80px; position: relative; overflow: hidden;">
+        <div class="section-bg">
+            <div class="section-orb section-orb-right"></div>
+            <div class="section-orb section-orb-left"></div>
+        </div>
+        <div class="container" style="max-width: 800px; position: relative; z-index: 10;">
+            <div id="dynamic-content">
+                <h1 id="page-title" class="hero-title" style="font-size: 3.5rem; margin-bottom: 1.5rem; text-align: left; line-height: 1.1;">Cargando...</h1>
+                <div id="page-body" class="info-content" style="font-size: 1.15rem; color: var(--text-secondary); line-height: 1.8; text-align: left;">
+                    <!-- Content injected here -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="nav-logo">
+                        <div class="logo-nova">
+                            <div class="logo-nova-ring logo-nova-ring-1"></div>
+                            <div class="logo-nova-ring logo-nova-ring-2"></div>
+                            <div class="logo-nova-ring logo-nova-ring-3"></div>
+                            <div class="logo-nova-core"></div>
+                        </div>
+                        <span class="logo-text">Nova Studio</span>
+                    </a>
+                    <p>Transformamos ideas en experiencias digitales extraordinarias desde 2014.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Twitter">𝕏</a>
+                        <a href="#" aria-label="LinkedIn">in</a>
+                        <a href="#" aria-label="Instagram">◎</a>
+                        <a href="#" aria-label="GitHub">⌥</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Servicios</h4>
+                    <a href="info.html?page=ui-ux" target="_blank">Diseño UI/UX</a>
+                    <a href="info.html?page=web" target="_blank">Desarrollo Web</a>
+                    <a href="info.html?page=apps" target="_blank">Apps Móviles</a>
+                    <a href="info.html?page=branding" target="_blank">Branding</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Empresa</h4>
+                    <a href="info.html?page=nosotros" target="_blank">Sobre Nosotros</a>
+                    <a href="info.html?page=careers" target="_blank">Careers</a>
+                    <a href="info.html?page=blog" target="_blank">Blog</a>
+                    <a href="index.html#contacto" target="_blank">Contacto</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="info.html?page=privacidad" target="_blank">Privacidad</a>
+                    <a href="info.html?page=terminos" target="_blank">Términos</a>
+                    <a href="info.html?page=cookies" target="_blank">Cookies</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 NovaStudio. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/info.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

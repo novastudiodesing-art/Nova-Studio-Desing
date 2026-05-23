@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Descargando Logo PNG...</title>
+</head>
+<body style="background: #12121a; color: white; font-family: sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; flex-direction: column;">
+    <h2>Generando PNG de alta calidad...</h2>
+    <p>Si la descarga no inicia automáticamente, haz clic en el botón de abajo.</p>
+    
+    <!-- Renderizador oculto -->
+    <img id="svgSource" src="images/nova-animation-static.svg" style="display: none;" crossorigin="anonymous">
+    <canvas id="canvas" width="800" height="800" style="display: none;"></canvas>
+
+    <button id="downloadBtn" style="padding: 12px 24px; background: #F26522; color: white; border: none; border-radius: 8px; font-size: 16px; cursor: pointer; margin-top: 20px;">
+        Descargar nova-logo.png
+    </button>
+
+    <script>
+        window.onload = () => {
+            const img = document.getElementById('svgSource');
+            const canvas = document.getElementById('canvas');
+            const ctx = canvas.getContext('2d');
+            const btn = document.getElementById('downloadBtn');
+
+            function downloadPNG() {
+                // Dibujar el SVG en el canvas (800x800 para alta resolución)
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+                
+                // Convertir a PNG y descargar
+                const pngUrl = canvas.toDataURL("image/png");
+                const link = document.createElement('a');
+                link.download = 'nova-logo-transparente.png';
+                link.href = pngUrl;
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+                
+                btn.textContent = '¡Descargado!';
+                setTimeout(() => btn.textContent = 'Descargar nova-logo.png', 3000);
+            }
+
+            img.onload = () => {
+                // Disparar descarga automática
+                downloadPNG();
+            };
+
+            btn.addEventListener('click', downloadPNG);
+        };
+    </script>
+</body>
+</html>

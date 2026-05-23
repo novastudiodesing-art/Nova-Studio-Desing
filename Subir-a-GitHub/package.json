@@ -1,0 +1,17 @@
+{
+  "name": "nova-studio",
+  "version": "1.0.0",
+  "description": "Nova Studio — Landing Page Backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.4.2",
+    "express": "^4.21.0",
+    "nodemailer": "^8.0.7"
+  }
+}
